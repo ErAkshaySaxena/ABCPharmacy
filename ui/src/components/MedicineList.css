@@ -1,0 +1,37 @@
+.medicine-list {
+  margin-top: 20px;
+}
+
+.search-container {
+  text-align: right; 
+  margin-bottom: 10px;
+}
+
+.search-container input {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.medicine-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+}
+
+.medicine-table th {
+  background-color: #1976d2;
+  color: white;
+  padding: 10px;
+  text-align: center; 
+}
+
+.medicine-table td {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+  text-align: center; 
+}
+
+.medicine-table tr:hover {
+  background-color: #f1f1f1;
+}
